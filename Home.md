@@ -1,1 +1,1 @@
-Welcome to the ii-constructor wiki!
+![image](https://github.com/user-attachments/assets/89fa0c3f-5b72-4d74-992b-01a57c24e9ef)
